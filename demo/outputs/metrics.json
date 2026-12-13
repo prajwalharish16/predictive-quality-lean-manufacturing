@@ -1,0 +1,36 @@
+{
+  "data": {
+    "units_total": 1567,
+    "fails_total": 104,
+    "features_raw": 590,
+    "features_after_cleaning": 444,
+    "train_units": 1096,
+    "train_fails": 78,
+    "test_units": 471,
+    "test_fails": 26,
+    "train_period": [
+      "2008-07-19 11:55:00",
+      "2008-09-26 02:26:00"
+    ],
+    "test_period": [
+      "2008-09-26 03:12:00",
+      "2008-10-17 06:07:00"
+    ],
+    "test_fail_rate": 0.055
+  },
+  "random_inspection_baseline": "inspecting x % of units at random finds about x % of fails",
+  "models": {
+    "Logistic regression (interpretable baseline)": {
+      "roc_auc": 0.594,
+      "average_precision": 0.07,
+      "fails_caught_inspecting_top_20pct": 0.231,
+      "fails_caught_inspecting_top_30pct": 0.385
+    },
+    "Random forest": {
+      "roc_auc": 0.592,
+      "average_precision": 0.074,
+      "fails_caught_inspecting_top_20pct": 0.231,
+      "fails_caught_inspecting_top_30pct": 0.423
+    }
+  }
+}
