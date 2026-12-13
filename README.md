@@ -70,7 +70,7 @@ From the practice demo:
 It writes `demo/outputs/metrics.json` and the chart. Random seed is fixed, so the numbers above repeat.
 
 ## My role
-Sole author of the seminar paper: research questions, literature search and selection, synthesis and recommendations. I wrote and ran the demo myself afterwards as a practice project. Figures are made for this repo.
+Sole author of the seminar paper: research questions, literature search and selection, synthesis and recommendations. The practice demo was added later with the help of an AI coding assistant and run end to end to check every number shown; it is not part of the paper. Figures are made for this repo.
 
 ## Repo map
 ```
