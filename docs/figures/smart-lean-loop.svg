@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-labelledby="t d">
+  <title id="t">Smart Lean loop: predictive quality inside Lean problem solving</title>
+  <desc id="d">A clockwise loop of four steps around a centre circle. 1 Sense: sensor data, process parameters, batch, tool and shift. 2 Predict: a model scores the risk of a defect. 3 Act: adjust parameters, prompt the operator, inspect the flagged units. 4 Learn: root cause analysis, kaizen, retrain the model. The centre reads: less waste, meaning fewer defects, less rework, less scrap and less inspection. A band at the bottom lists the conditions: data quality, IT integration, interpretable models and workforce readiness.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7B7F86"/>
+    </marker>
+    <style>
+      text { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #FFFFFF; text-anchor: middle; }
+      .h { font-size: 15px; font-weight: 700; }
+      .i { font-size: 12.5px; }
+      .arc { stroke: #7B7F86; stroke-width: 2.5; fill: none; marker-end: url(#ah); }
+    </style>
+  </defs>
+  <path class="arc" d="M452 45 Q615 45 615 148"/>
+  <path class="arc" d="M615 227 Q615 335 458 335"/>
+  <path class="arc" d="M268 335 Q105 335 105 232"/>
+  <path class="arc" d="M105 153 Q105 45 262 45"/>
+
+  <rect x="270" y="10" width="180" height="72" rx="36" fill="#5A7A10"/>
+  <text class="h" x="360" y="36">1 · Sense</text>
+  <text class="i" x="360" y="55">sensor data, parameters,</text>
+  <text class="i" x="360" y="72">batch, tool, shift</text>
+
+  <rect x="520" y="153" width="190" height="72" rx="36" fill="#2E7A3C"/>
+  <text class="h" x="615" y="179">2 · Predict</text>
+  <text class="i" x="615" y="198">model scores the risk</text>
+  <text class="i" x="615" y="215">of a defect</text>
+
+  <rect x="270" y="299" width="180" height="72" rx="36" fill="#5A7A10"/>
+  <text class="h" x="360" y="325">3 · Act</text>
+  <text class="i" x="360" y="344">adjust, prompt operator,</text>
+  <text class="i" x="360" y="361">inspect flagged units</text>
+
+  <rect x="10" y="153" width="190" height="72" rx="36" fill="#2E7A3C"/>
+  <text class="h" x="105" y="179">4 · Learn</text>
+  <text class="i" x="105" y="198">root cause, kaizen,</text>
+  <text class="i" x="105" y="215">retrain the model</text>
+
+  <circle cx="360" cy="190" r="74" fill="#5E6A52"/>
+  <text class="h" x="360" y="178">Less waste</text>
+  <text class="i" x="360" y="199">defects · rework</text>
+  <text class="i" x="360" y="217">scrap · inspection</text>
+
+  <rect x="10" y="390" width="700" height="40" rx="8" fill="#5E6A52"/>
+  <text class="i" x="360" y="415">Conditions: data quality · IT integration · interpretable models · workforce readiness</text>
+</svg>

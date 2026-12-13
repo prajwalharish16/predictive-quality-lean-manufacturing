@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 84" width="720" height="84" role="img" aria-labelledby="t d">
+  <title id="t">Demo facts from the SECOM practice run</title>
+  <desc id="d">Four tiles. 1,567 units in the SECOM dataset. 104 failed units, 6.6 percent. 26 failed units in the test period. Inspecting the 20 percent of test units with the highest predicted risk finds 23 percent of the fails; the top 30 percent finds 42 percent. Source: demo/outputs/metrics.json.</desc>
+  <defs>
+    <style>
+      text { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #FFFFFF; text-anchor: middle; }
+      .n { font-size: 22px; font-weight: 700; }
+      .l { font-size: 12px; }
+    </style>
+  </defs>
+  <path d="M10 10 H170 L180 42 L170 74 H10 Z" fill="#2E7A3C"/>
+  <text class="n" x="92" y="41">1,567</text><text class="l" x="92" y="60">units in SECOM</text>
+  <path d="M186 10 H346 L356 42 L346 74 H186 L196 42 Z" fill="#5A7A10"/>
+  <text class="n" x="272" y="41">104</text><text class="l" x="272" y="60">fails (6.6 %)</text>
+  <path d="M362 10 H522 L532 42 L522 74 H362 L372 42 Z" fill="#5E6A52"/>
+  <text class="n" x="448" y="41">26</text><text class="l" x="448" y="60">fails in test period</text>
+  <path d="M538 10 H710 V74 H538 L548 42 Z" fill="#2E7A3C"/>
+  <text class="n" x="627" y="41">23 % · 42 %</text><text class="l" x="627" y="60">of fails in top 20 % · 30 %</text>
+</svg>
